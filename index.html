@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andale Banner Automation</title>
+<meta name="description" content="Andale Banner Automation updates the Andale YouTube channel banner on a schedule.">
+<style>body{font-family:system-ui,sans-serif;max-width:680px;margin:48px auto;padding:0 16px;line-height:1.6;color:#222}a{color:#1a5fd6}h2{margin-top:32px}</style>
+</head>
+<body>
+<h1>Andale Banner Automation</h1>
+<p>Andale Banner Automation is a Google Apps Script automation that updates the banner (channel art) of the Andale YouTube channel on a weekly schedule, so the banner always promotes the show that is airing at that time.</p>
+
+<h2>How it works</h2>
+<ol>
+<li>The channel owner keeps the banner images in a folder in their own Google Drive.</li>
+<li>At each scheduled time, the script picks the image for that time slot.</li>
+<li>It uploads the image to YouTube and sets it as the banner of the owner's own channel, using the YouTube Data API (channelBanners.insert and channels.update).</li>
+</ol>
+
+<h2>Google user data</h2>
+<p>The app requests these Google OAuth scopes:</p>
+<ul>
+<li><strong>youtube</strong>: to upload the banner image and update the branding settings of the owner's own channel.</li>
+<li><strong>script.external_request</strong>: to download the banner image from the owner's Drive folder.</li>
+<li><strong>script.scriptapp</strong>: to run the banner change automatically at the scheduled times.</li>
+</ul>
+<p>The app does not store, sell or share any user data, and it is used only by the owner of the Andale channel. Read the full <a href="privacy.html">Privacy Policy</a>.</p>
+
+<p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+</body>
+</html>
